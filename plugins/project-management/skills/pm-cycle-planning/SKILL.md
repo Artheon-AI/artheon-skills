@@ -20,6 +20,7 @@ In chat, write every issue ID with its title, every time: "ART-93 Sending setup"
 - **Goal**: the cycle's one-line outcome, in words. It is never a numeric target.
 - **Must-win**: one of the one to three results that make the cycle a success, each with a done condition.
 - **Cycle log**: the Plan and Review sections of each cycle page, together with its Goal.
+- **Roadmap**: the active projects with their milestones and target dates.
 
 ## 1. Check the connection
 Call `notion-get-self`. If the Notion tools are missing or refused, stop and end with: "Notion is not connected: reconnect it, then Run now."
@@ -32,34 +33,40 @@ Done when you hold the links of Issues, Cycles, Projects, Milestones and Notes, 
 Query Cycles for the Current cycle and its neighbours, with their dates. Resolve the ending and target cycles from today's date (see Words).
 Then list the slipped issues:
 - When the ending cycle is still Current, they are its open issues.
-- When it has closed, Notion has moved them into the target cycle and removed them from the ending one. They are the open issues in the target cycle that the ending cycle's Plan lists. For a cycle without a Plan, take the target cycle's open issues created before it started, and confirm the list in round 1.
+- When it has closed, Notion has moved them into the target cycle and removed them from the ending one. They are the open issues in the target cycle that the ending cycle's Plan lists. For a cycle without a Plan, take the target cycle's open issues created before it started, and confirm the list with the ending-cycle questions.
 
-## 4. Review the ending cycle
+## 4. Check the roadmap
+For each active project, read its page, its milestones with their target dates, and how far each milestone's issues have come. Judge from what the knowledge base holds whether it is on track: deadlines, client promises and what the person wrote lately all count.
+Draft the roadmap brief: one line per active project with its milestones, their dates, and on track, at risk or off track. Then recommend the changes the context calls for: a new or reworded milestone, a moved date, a new project, a project paused or closed. When the roadmap holds, say that no changes are proposed.
+Done when every active project has its line.
+
+## 5. Review the ending cycle
 The issues are the record. For each issue the ending cycle held, read its status, its Progress line and what changed during the cycle. Read the person's daily notes from the cycle's days for context: they explain the week, and the issues decide what happened.
 Draft the Review: each must-win of the ending cycle's Plan as hit or missed with one line why, each slipped issue with a proposed decision, one thing to keep and one to change, and the count line.
 Done when every issue the ending cycle held has a place in the draft.
 
-## 5. Draft the plan
+## 6. Draft the plan
 - **Order:** slipped issues first, then Urgent and High issues in Todo, issues due within the target cycle, and the next steps of each active project's next milestone.
 - **Capacity:** propose what the person can finish, judged by what each issue involves. A cycle of three crucial issues and one of ten small ones are both fine; the count is never a target.
 - **Goal and must-wins:** a one-line Goal and one to three must-wins with done conditions, drawn from the committed issues.
 - **Flags**, each with a recommendation:
   - an issue at Carried 2 or more: split it, shrink it, drop it to Backlog or cancel it;
-  - an active project with nothing in the target cycle;
   - Todo issues in no cycle: pull in, or back to Backlog;
   - up to five Backlog issues untouched for more than four weeks: keep or cancel.
 
-## 6. Align in rounds
+## 7. Align in rounds
 Invoke `mattpocock-skills:grilling` and run the alignment with it. Without that skill: number each question, give your recommended answer, word it so "yes" accepts the recommendation, ask every question whose prerequisites are settled, then wait for the answers.
-Open round 1 with a short Review summary (what got done, what slipped, the must-wins) and the drafted plan, then the questions. A scheduled run ends here and waits.
+The roadmap is the root of the design tree: the ending cycle's issues hang off it, and the target cycle's plan hangs off both.
+Open round 1 with the roadmap brief, a short Review summary (what got done, what slipped, the must-wins) and the drafted plan, then the first questions. A scheduled run ends here and waits.
 Done when the person says the plan is agreed. Answers to single questions are not that yes; ask for it once the frontier is empty.
 
-## 7. Write
+## 8. Write
 Re-read Notion first: resolve the target cycle again from today's date and reconcile with whatever Notion's rollover moved since the prep. Running this step twice changes nothing: a line already in the Review means its writes are done.
 - **Kept slipped issues:** Cycle set to the target cycle, Carried +1.
 - **Dropped issues:** Status Backlog and Cycle cleared, so Notion does not move them. Todo means "in the current or next cycle", so every issue leaving a cycle goes to Backlog.
 - **Canceled issues:** Status Canceled.
 - **Pulled-in issues:** Cycle set to the target cycle; Status Todo unless already In progress. When a sub-issue joins, its parent joins too.
+- **Roadmap:** the agreed milestones and projects created or changed, and their issues linked.
 - **Target cycle:** Goal set; the Plan section filled.
 - **Ending cycle:** the Review section filled.
 Never create cycles and never change their dates or names. Cycle pages from before the Plan and Review template get the two headings added.
@@ -84,4 +91,4 @@ Review section, under "## Review":
 Done when every agreed change is in Notion and both sections are filled.
 
 ## Finish
-End with a few lines: the target cycle as a mention with its Goal and must-wins, what changed in Notion, and anything left for the person.
+End with a few lines: the target cycle as a mention with its Goal and must-wins, the roadmap changes, what else changed in Notion, and anything left for the person.
