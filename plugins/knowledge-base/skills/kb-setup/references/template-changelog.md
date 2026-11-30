@@ -27,6 +27,15 @@ Each entry has:
 5. "This company" and "Company notes" are the company's: never touch them.
 6. Last, when every step is checked: move the Agent Instructions version line to the new version and date, change the Template page's "Template version" line to match, and write `<version> applied <date>` under Updates.
 
+## 1.8 (2026-11-26)
+
+**For people:** each project has its own Notion icon (not an emoji) that fits what it is about, so projects are easy to tell apart in lists.
+
+**Steps for agents:**
+1. Projects (`db-projects`): give each project row a Notion icon from Notion's icon set (`icons/<name>_<color>`) that fits the project, one per project. Done when every project row has a Notion icon.
+2. From `knowledge-base` 0.2.12 the weekly job gives new projects their icon: ask the owner and members to update the plugin.
+3. Move the version line to `Template version 1.8, <date>` ("Applying an update", step 6).
+
 ## 1.7 (2026-11-26)
 
 **For people:** "Factory" is now "Automation", the only word for work that runs on its own. The Factories pages are called Automations, and Processes can say where an automation runs and link its definition.

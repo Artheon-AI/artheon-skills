@@ -273,7 +273,7 @@ Without a module, its page goes; databases that every base keeps (Projects; Clie
 
 **Automations** (personal, under the AI area): "My scheduled jobs and automations. Company jobs are on the company's Automations page."
 
-**Icons.** Emoji only on each space's root items, wikis, hubs and personal areas, databases, module pages and Shared, and top-level processes. Every other page and row has none.
+**Icons.** Emoji only on each space's root items, wikis, hubs and personal areas, databases, module pages and Shared, and top-level processes; each project gets its own Notion icon (not an emoji) that fits what it is about. Every other page and row has none.
 
 ## Database templates
 
