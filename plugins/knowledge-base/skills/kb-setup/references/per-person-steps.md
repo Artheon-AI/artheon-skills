@@ -53,11 +53,11 @@ Create "Notion nightly maintenance - \<Name>" as a scheduled task by asking Clau
 3. Approve the Notion tools "for all scheduled runs". A tool left on "always ask" makes a run finish without it.
 4. Check the run: it filed something or reported "Nothing to file".
 
-Then add the job to the person's own Automations page (under the AI area of Home - \<Name>): Job, When, What it does, Where it runs, with "running since \<date>". Personal jobs stay off the company's Automations page. A connector added later needs the task created again.
+Then add the job to the person's own Automations page (under the AI area of Home - \<Name>): a job page ([template texts](template-texts.md), "Job page") with its exact prompt and "running since \<date>", and a table row Job (a mention of that page), When, What it does, Where it runs. Personal jobs stay off the company's Automations page. A connector added later needs the task created again.
 
 ## P6 Owner and sellers
 
-- The owner also creates "Notion nightly maintenance - Company" (Sonnet, about 02:00) and "Notion weekly maintenance" (Opus, Sunday about 04:00), with the same four steps and their prompts.
+- The owner also creates "Notion nightly maintenance - Company" (Sonnet, about 02:00) and "Notion weekly maintenance" (Opus, Sunday about 04:00), with the same four steps and their prompts, and mark their job pages on the company's Automations page "running since \<date>".
 - People who sell may add, on a yes, "Outreach prep - \<Name>" (weekdays early morning, Sonnet, runs `daily-outreach`); the owner may add "Sales weekly review" (Monday morning, runs `weekly-sales-review`). For both, allow Gmail read, search and draft for all runs; send stays on "Always ask".
 
 ## P7 Tick the person

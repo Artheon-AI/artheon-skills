@@ -87,6 +87,7 @@ Hubs are the top-level pages of `wiki-home`; wiki pages are children of their hu
 | `pg-suppliers-logistics` | Suppliers and logistics | `hub-how-we-work` | `ecom` | Kept for `ecom`; removed otherwise | - |
 | `pg-catalogue-standards` | Catalogue standards | `hub-how-we-work` | `ecom` | Kept for `ecom`; removed otherwise | - |
 | `pg-confidentiality-reuse` | Confidentiality and reuse | `hub-how-we-work` | `expertise` | Kept for `expertise`; removed otherwise | - |
+| `pg-cycle-rituals` | Cycle rituals (this company's inputs for cycle planning) | `hub-how-we-work` | All | Project management chosen | Project management |
 | `pg-clauses-templates` | Clauses and templates | `hub-how-we-work` | `expertise` | Kept for `expertise`; removed otherwise | - |
 | `pg-people-handbook` | People handbook | `hub-people` | All | Always | - |
 | `pg-learning` | Learning | `hub-people` | - | Optional | - |

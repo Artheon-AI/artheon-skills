@@ -94,7 +94,10 @@ How agents work with Issues, Cycles and Milestones. It adds to <Agent Instructio
 - Work to do is an Issue in its Project, created with the Issue template. Its body is the prompt for whoever does it: What to do, Done when, Links, Progress.
 - Set In progress when you start and Done when every "Done when" box holds. Owner, Due and Estimate stay empty until someone states them.
 - Issues raised by people outside the team, or suggested by you unasked, start at Triage.
-- Notion creates, starts and closes cycles; find the current one through the Current cycle view. When a sub-issue joins a cycle, its parent joins it too.
+- Notion creates, starts and closes cycles and moves unfinished issues into the next one; find the current one through the Current cycle view. Never create cycles or change their dates or names. When a sub-issue joins a cycle, its parent joins it too.
+- Todo means "in the current or next cycle". An issue leaving a cycle goes back to Backlog.
+- The cycle log is each cycle's Goal and its page's Plan and Review sections. Carried counts the cycles an issue slipped and was kept. Both are written at cycle planning (`pm-cycle-planning`); the daily stand-up (`pm-daily-standup`) updates the issues the person mentions and adds an issue to the cycle only when asked.
+- <Cycle rituals mention> holds this company's inputs for planning: what to read first, what counts as progress, when the person plans.
 - Notion leaves sub-issues behind when their parent is trashed, so settle them first: move or trash them, and ask about them when the person named only the parent.
 - To give work to an agent, ask it in the conversation or set Owner to its Notion member.
 ```
@@ -209,7 +212,9 @@ Property references follow renames on their own; the quoted option names do not.
 
 ## Descriptions
 
-- **Cycles:** "Notion's sprints, used as cycles: Notion creates, starts and closes them, and moves unfinished issues to the next one. Notion titles them "Sprint N". Never create or edit cycle pages; find the current one through the Current cycle view on the Cycle board."
+- **Cycles:** "Notion's sprints, used as cycles: Notion creates, starts and closes them, and moves unfinished issues to the next one. Notion titles them "Sprint N". Never create cycles or change their dates or names; find the current one through the Current cycle view on the Cycle board. The Goal and the page's Plan and Review sections are the cycle log, written at cycle planning."
+- **Cycles' Goal** (text): "The cycle's outcome in one line, in words, never a numeric target. Set at cycle planning."
+- **Issues' Carried** (number, layout: hide if empty): "How many cycles this issue slipped and was kept. Cycle planning adds 1; at 2 or more the issue is split, shrunk, dropped to Backlog or canceled."
 - **Deals' Stage** and **Issues' Status** descriptions name their options; rewrite them with the options.
 - **Clients' Contacts** (two-way, shown on People as **Client**): "The people we deal with at this client. Two-way: each person shows this client as Client; set either side." People's Client: "The client organisation this person works for. Two-way with Contacts on Clients; set either side."
 - **Notes** (personal): title rule "a Daily note's title is the date the Daily template sets"; Name: "What the note is about. Daily: the date the Daily template sets. Meeting: \"YYYY-MM-DD Topic - Counterparty\"."
@@ -243,7 +248,7 @@ No create buttons.
 - 📚 **Shared**: Meetings, Decisions, Ideas, Processes, Equipment, Events. A plain page, no text.
 
 **Module pages.** Each is one line, one tabs block, then its database blocks:
-- Project management: "Projects hold the work and Issues the pieces of it; each week's Issues run in a cycle on the Cycle board, which Notion starts and closes." Tabs: Current cycle (Issues, Cycle: Current, grouped by Status), Issues (grouped by Status), Projects (grouped by Status), Milestones (by Target date).
+- Project management: "Projects hold the work and Issues the pieces of it; each week's Issues run in a cycle on the Cycle board, which Notion starts and closes." Tabs: Current cycle (Issues, Cycle: Current, grouped by Status; shows Carried), Issues (grouped by Status), Projects (grouped by Status), Milestones (by Target date).
 - CRM: "Deals is the worklist, People the address book, Clients the organisations." Tabs: Pipeline (open Deals grouped by Stage), Reach out (People with Warmth Hot, Warm or Lukewarm, Roles not Team, Do not contact unticked), Clients (grouped by Stage), Partners (not Complete).
 
 Without a module, its page goes; databases that every base keeps (Projects; Clients, People, Partners, Proof) move to Shared first ([parts manifest](parts-manifest.md)).
@@ -257,21 +262,23 @@ Without a module, its page goes; databases that every base keeps (Projects; Clie
 - Systems: Processes.
 - AI: Ideas (Area AI, not Complete), Processes.
 
-**Sprint template** (Cycles' "New sprint"): one tabs block, This cycle (Issues whose Cycle is the template itself, grouped by Status; Notion points it at each new cycle) and No cycle (open Issues in no cycle), then Notion's "Planning notes" toggle.
+**Sprint template** (Cycles' "New sprint"): one tabs block, This cycle (Issues whose Cycle is the template itself, grouped by Status; Notion points it at each new cycle) and No cycle (open Issues in no cycle), then "## Plan" ("Written at cycle planning: the Goal, one to three must-wins with done conditions, the committed issues.") and "## Review" ("Written when the cycle ends: each must-win hit or missed and why, slipped issues and the decision on each, keep one thing, change one, and one count line."), each hint in grey.
 
 **Management** Home view: after its linked Contracts view (By cancel date), a "Records" heading holding the Contracts and Hiring database blocks.
 
 **Home - \<Name>** Home view:
 1. Two columns at the very top, no heading: on the left the "New capture" button (adds a Notes page with Type Capture, then opens it); on the right one plain line, "📅 Today's note: <mention of today's daily note>". A mention, not a view, so the nightly personal job can re-point it each day with one targeted edit; setup points it at the person's first daily note. In the master it reads "📅 Today's note:" with a grey placeholder, "set at setup, then each night".
 2. "Start here": a mention of Agent Instructions - \<Name>, then the `/kb-guide` line.
-3. "Areas": the area page blocks, each with one emoji. The master has one starter area, 🤖 AI, holding the person's **Automations** page (intro line, then "Scheduled jobs": a table Job, When, What it does, Where it runs); the 1:1 page shows here too.
+3. "Areas": the area page blocks, each with one emoji. The master has one starter area, 🤖 AI, holding the person's **Automations** page (intro line, then "Scheduled jobs": the job-page line and a table Job, When, What it does, Where it runs); the 1:1 page shows here too.
 4. "My records": a tabs block with linked views: Captures, Active projects, Recent notes, Reading (when kept).
 
 **Databases** (personal): one intro line, then Notes, Projects, Reading, People and Tasks, whichever the person keeps, as child database blocks.
 
-**Automations** (company, under the AI hub): "The company's automations, then the company's scheduled jobs. Each person's own jobs, such as their personal nightly job, are on the Automations page under the AI area of their Home." Then "Automations": "Each automation is a row in Processes with Done by Automation; its definition lives in the automation platform. For each one: what it does, which process it serves, who looks after it, and where it runs." Then "Scheduled jobs": a table Person, Job, When, What it does.
+**Automations** (company, under the AI hub): "The company's automations, then the company's scheduled jobs. Each person's own jobs, such as their personal nightly job, are on the Automations page under the AI area of their Home." Then "Automations": "Each automation is a row in Processes with Done by Automation; its definition lives in the automation platform. For each one: what it does, which process it serves, who looks after it, and where it runs." Then "Scheduled jobs": "Each job has its own page below with what it does, its schedule, model, skill, exact prompt, where it runs and since when; this table is the index, with each Job a mention of its page." and a table Person, Job, When, What it does.
 
-**Automations** (personal, under the AI area): "My scheduled jobs and automations. Company jobs are on the company's Automations page."
+**Automations** (personal, under the AI area): "My scheduled jobs and automations. Company jobs are on the company's Automations page." Then "Scheduled jobs" with the same job-page line as the company page.
+
+**Job page** (a child page of an Automations page, one per scheduled job, titled as the job): bullets What it does, When, Model, Skill, Where it runs, State ("not created yet", then "running since <date>"), then "## Prompt" with the exact task prompt in a `text` code block, so the job can be recreated by copying it.
 
 **Icons.** Emoji only on each space's root items, wikis, hubs and personal areas, databases, module pages and Shared, and top-level processes; each project gets its own Notion icon (not an emoji) that fits what it is about. Every other page and row has none.
 
@@ -312,8 +319,8 @@ Read after the company Agent Instructions whenever you work for <Name>. <Name> e
 
 - <Home - <Name> mention>: my wiki and home page; its top-level pages are my areas.
 - <Databases mention>: the page that holds my databases below.
-- <Notes mention>: captures, notes, daily notes, resources, private meetings. The nightly job creates each day's note from the Daily template and links it from Home - <Name>, so find today's note (Type Daily, Date today) rather than creating one; only the nightly job creates daily notes. When you create a note, set its Daily note to today's daily note; the daily note lists the notes linked to it. Views: By day, Captures, Daily, Resources, Meetings, Edited recently. Templates: Daily `<id>`, Meeting `<id>`; a capture needs none.
-- <Automations mention> (under the AI area of Home - <Name>): my scheduled jobs, one line each. A job of mine is listed here, never on the company's Automations page.
+- <Notes mention>: captures, notes, daily notes, resources, private meetings. The nightly job creates each day's note from the Daily template and links it from Home - <Name>, so find today's note (Type Daily, Date today) rather than creating one; only the nightly job creates daily notes, and the daily stand-up when the nightly job has missed a day. Agents write in a daily note under Agent; the daily stand-up also adds the Work todos I agree to in it. When you create a note, set its Daily note to today's daily note; the daily note lists the notes linked to it. Views: By day, Captures, Daily, Resources, Meetings, Edited recently. Templates: Daily `<id>`, Meeting `<id>`; a capture needs none.
+- <Automations mention> (under the AI area of Home - <Name>): my scheduled jobs, each on its own page with its prompt, indexed in the page's table. A job of mine is listed here, never on the company's Automations page.
 - 1:1 pages (copies of <1:1 - Name mention>, under Home - <Name>): one running page per person I meet one to one, shared with them. (Managers.)
 - <Projects mention>: my personal projects. Template: Project `<id>`. (Owners; optional for others.)
 - <Reading mention>: books I read or want to read. (Optional.)

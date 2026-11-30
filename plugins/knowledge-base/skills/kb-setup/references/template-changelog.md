@@ -27,6 +27,20 @@ Each entry has:
 5. "This company" and "Company notes" are the company's: never touch them.
 6. Last, when every step is checked: move the Agent Instructions version line to the new version and date, change the Template page's "Template version" line to match, and write `<version> applied <date>` under Updates.
 
+## 1.9 (2026-11-30)
+
+**For people:** cycles get a light planning rhythm. Each issue shows how many cycles it slipped (Carried), each cycle has a one-line Goal, and a cycle page holds a Plan written at the start and a Review written at the end. A new Cycle rituals page in How we work holds the company's own inputs for planning. On the Automations pages, each scheduled job has its own page with its exact prompt, so any job can be recreated by copying it. The `project-management` plugin's `pm-cycle-planning` and `pm-daily-standup` skills use all of this; installing them is optional.
+
+**Steps for agents** (project management parts only where the base has them):
+1. Issues (`db-issues`): add the number property Carried with the description in [template texts](template-texts.md), "Descriptions", hide-if-empty in the page layout. Show it on the Cycle board's Current cycle and Cycle planning views (`db-cycle-board`) and on the Project management page's Current cycle tab (`pg-pm`). Done when a fetch of each view lists Carried.
+2. Cycles (`db-cycles`): add the text property Goal and replace the Cycles description, both from "Descriptions". Done when a fetch shows Goal and the new description.
+3. Cycles' "New sprint" template: replace the "Planning notes" toggle with the Plan and Review headings and their grey hints ([template texts](template-texts.md), "Sprint template"); keep the tabs block. Existing cycle pages stay as they are. Done when the template shows both headings and no toggle.
+4. Project management for agents (`ai-pm`): replace its body with the text in [template texts](template-texts.md), with the Cycle rituals mention pointing at step 5's page.
+5. How we work (`hub-how-we-work`): create the page "Cycle rituals" (`pg-cycle-rituals`) above Records, with the empty sections Cycles and Inputs for planning as in the master; add it to the parts map. Done when it fetches under How we work.
+6. Automations (`pg-factories`, and each person's `ps-factories` the owner names, and the personal space template): add the job-page line under "Scheduled jobs" ([template texts](template-texts.md), "Automations"). For each job in the table, create its job page ("Job page") with the prompt from "Task prompts" and turn the Job cell into a mention of it. Done when every row's Job opens a page with a Prompt block.
+7. Agent Instructions - \<Name> (each the owner names, and the personal space template): in the Notes line, replace "only the nightly job creates daily notes." with the 1.9 wording, and in the Automations line replace "one line each" with "each on its own page with its prompt, indexed in the page's table" ([template texts](template-texts.md), "Agent Instructions - \<Name>").
+8. Move the version line to `Template version 1.9, <date>` ("Applying an update", step 6).
+
 ## 1.8 (2026-11-26)
 
 **For people:** each project has its own Notion icon (not an emoji) that fits what it is about, so projects are easy to tell apart in lists.
