@@ -1,13 +1,13 @@
 {
   "name": "project-management",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Weekly cycle planning and the daily stand-up on a Notion knowledge base with Artheon's project management module.",
   "author": {
     "name": "Artheon",
     "url": "https://artheon.ai"
   },
-  "homepage": "https://github.com/Artheon-AI/skills",
-  "repository": "https://github.com/Artheon-AI/skills",
+  "homepage": "https://github.com/Artheon-AI/artheon-skills",
+  "repository": "https://github.com/Artheon-AI/artheon-skills",
   "license": "MIT",
   "keywords": ["notion", "project-management", "cycles", "planning", "stand-up"],
   "dependencies": [

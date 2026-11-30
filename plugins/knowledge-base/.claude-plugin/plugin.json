@@ -1,13 +1,13 @@
 {
   "name": "knowledge-base",
-  "version": "0.2.13",
+  "version": "0.2.14",
   "description": "Set up and maintain a Notion knowledge base built from Artheon's template.",
   "author": {
     "name": "Artheon",
     "url": "https://artheon.ai"
   },
-  "homepage": "https://github.com/Artheon-AI/skills",
-  "repository": "https://github.com/Artheon-AI/skills",
+  "homepage": "https://github.com/Artheon-AI/artheon-skills",
+  "repository": "https://github.com/Artheon-AI/artheon-skills",
   "license": "MIT",
   "keywords": ["notion", "knowledge-base", "setup", "maintenance"]
 }

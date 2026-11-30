@@ -14,19 +14,19 @@ Artheon's plugin marketplace, named `artheon`. It ships the Agent Skills behind 
 
 Add it once, then install the plugins you need.
 
-**Claude app:** Customize > Plugins > Add > Add marketplace, enter `Artheon-AI/skills`, then install `knowledge-base`, `sales` if you sell, and `project-management` if you plan in cycles. For `project-management`, first add the marketplace `mattpocock/skills` the same way and install `mattpocock-skills`. Plugins update on their own.
+**Claude app:** Customize > Plugins > Add > Add marketplace, enter `Artheon-AI/artheon-skills`, then install `knowledge-base`, `sales` if you sell, and `project-management` if you plan in cycles. For `project-management`, first add the marketplace `mattpocock/skills` the same way and install `mattpocock-skills`. Plugins update on their own.
 
 **Claude Code:**
 
 ```sh
-claude plugin marketplace add Artheon-AI/skills
+claude plugin marketplace add Artheon-AI/artheon-skills
 claude plugin install knowledge-base@artheon
 claude plugin install sales@artheon   # if you sell
 claude plugin marketplace add mattpocock/skills   # for project-management
 claude plugin install project-management@artheon
 ```
 
-Inside a session, `/plugin marketplace add Artheon-AI/skills` and `/plugin install knowledge-base@artheon` (or `sales@artheon`) do the same. Run `claude plugin marketplace update artheon` to pick up a new release.
+Inside a session, `/plugin marketplace add Artheon-AI/artheon-skills` and `/plugin install knowledge-base@artheon` (or `sales@artheon`) do the same. Run `claude plugin marketplace update artheon` to pick up a new release.
 
 ## Template versions
 

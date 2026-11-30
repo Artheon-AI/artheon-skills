@@ -9,7 +9,7 @@ Contents: version line; "How this base works"; Agent Instructions subpages; "Thi
 First line of Agent Instructions:
 
 ```markdown
-Template version <x>, <date>. Changelog: [template changelog](https://github.com/Artheon-AI/skills/blob/main/plugins/knowledge-base/skills/kb-setup/references/template-changelog.md). For people: "How this base works" comes from Artheon's template and is refreshed by updates; write your own conventions under "Company notes".
+Template version <x>, <date>. Changelog: [template changelog](https://github.com/Artheon-AI/artheon-skills/blob/main/plugins/knowledge-base/skills/kb-setup/references/template-changelog.md). For people: "How this base works" comes from Artheon's template and is refreshed by updates; write your own conventions under "Company notes".
 ```
 
 ## "How this base works"

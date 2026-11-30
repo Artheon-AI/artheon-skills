@@ -7,8 +7,8 @@ Steps the person already did (a plugin installed, Notion connected) are checked 
 ## P1 Plugins
 
 - Add Artheon's marketplace and install `knowledge-base`:
-  - Claude app: Customize > Plugins > Add > Add marketplace, `Artheon-AI/skills`, then install `knowledge-base`.
-  - Claude Code: `claude plugin marketplace add Artheon-AI/skills`, then `claude plugin install knowledge-base@artheon`.
+  - Claude app: Customize > Plugins > Add > Add marketplace, `Artheon-AI/artheon-skills`, then install `knowledge-base`.
+  - Claude Code: `claude plugin marketplace add Artheon-AI/artheon-skills`, then `claude plugin install knowledge-base@artheon`.
 - `sales` too, if the person sells and the base has the CRM module (Deals exists).
 - Matt Pocock's skills plugin, following its own README (for Claude, from Anthropic's official marketplace), so it stays current.
 - Notion's official plugin.
