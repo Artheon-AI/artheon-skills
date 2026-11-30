@@ -33,7 +33,7 @@ Done when you hold the links of Issues, Cycles, Projects, Milestones and Notes, 
 Query Cycles for the Current cycle and its neighbours, with their dates. Resolve the ending and target cycles from today's date (see Words).
 Then list the slipped issues:
 - When the ending cycle is still Current, they are its open issues.
-- When it has closed, Notion has moved them into the target cycle and removed them from the ending one. They are the open issues in the target cycle that the ending cycle's Plan lists. For a cycle without a Plan, take the target cycle's open issues created before it started, and confirm the list with the ending-cycle questions.
+- When it has closed, Notion has moved them into the target cycle and removed them from the ending one. They are the open issues in the target cycle that the ending cycle's Plan lists. For a cycle without a Plan, they are the target cycle's open issues created before it started.
 
 ## 4. Check the roadmap
 For each active project, read its page, its milestones with their target dates, and how far each milestone's issues have come. Judge from what the knowledge base holds whether it is on track: deadlines, client promises and what the person wrote lately all count.
@@ -42,13 +42,13 @@ Done when every active project has its line.
 
 ## 5. Review the ending cycle
 The issues are the record. For each issue the ending cycle held, read its status, its Progress line and what changed during the cycle. Read the person's daily notes from the cycle's days for context: they explain the week, and the issues decide what happened.
-Draft the Review: each must-win of the ending cycle's Plan as hit or missed with one line why, each slipped issue with a proposed decision, one thing to keep and one to change, and the count line.
+Draft the Review: each must-win of the ending cycle's Plan as hit or missed with one line why, the slipped issues, each kept unless you see a reason to split, shrink, drop or cancel it, one thing to keep and one to change, and the count line.
 Done when every issue the ending cycle held has a place in the draft.
 
 ## 6. Draft the plan
-- **Order:** slipped issues first, then Urgent and High issues in Todo, issues due within the target cycle, and the next steps of each active project's next milestone.
-- **Capacity:** propose what the person can finish, judged by what each issue involves. A cycle of three crucial issues and one of ten small ones are both fine; the count is never a target.
-- **Goal and must-wins:** a one-line Goal and one to three must-wins with done conditions, drawn from the committed issues.
+- **Candidates:** the issues that could go into the target cycle, grouped by project and milestone in roadmap order: slipped issues, Urgent and High issues in Todo, issues due within the target cycle, and the next steps of each active milestone.
+- **Your pick:** the candidates the person can finish, judged by what each issue involves and the working days Cycle rituals gives. A cycle of three crucial issues and one of ten small ones are both fine; the count is never a target.
+- **Goal and must-wins:** a one-line Goal and one to three must-wins with done conditions, drawn from your pick.
 - **Flags**, each with a recommendation:
   - an issue at Carried 2 or more: split it, shrink it, drop it to Backlog or cancel it;
   - Todo issues in no cycle: pull in, or back to Backlog;
@@ -57,7 +57,8 @@ Done when every issue the ending cycle held has a place in the draft.
 ## 7. Align in rounds
 Invoke `mattpocock-skills:grilling` and run the alignment with it. Without that skill: number each question, give your recommended answer, word it so "yes" accepts the recommendation, ask every question whose prerequisites are settled, then wait for the answers.
 The roadmap is the root of the design tree: the ending cycle's issues hang off it, and the target cycle's plan hangs off both.
-Open round 1 with the roadmap brief, a short Review summary (what got done, what slipped, the must-wins) and the drafted plan, then the first questions. A scheduled run ends here and waits.
+Put the person's judgment calls as open questions: the context, two or three options, and your pick, so "yes" still accepts it. The cycle's scope is one of these: show the candidates and let the person choose the fit. Bundle housekeeping (kept slipped issues, the flags) into one question per kind, with the list.
+Open round 1 with the roadmap brief, a short Review summary (what got done, what slipped, the must-wins) and the candidates with your pick, then the first questions. A scheduled run ends here and waits.
 Done when the person says the plan is agreed. Answers to single questions are not that yes; ask for it once the frontier is empty.
 
 ## 8. Write
