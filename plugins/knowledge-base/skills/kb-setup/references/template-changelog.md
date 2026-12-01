@@ -27,6 +27,18 @@ Each entry has:
 5. "This company" and "Company notes" are the company's: never touch them.
 6. Last, when every step is checked: move the Agent Instructions version line to the new version and date, change the Template page's "Template version" line to match, and write `<version> applied <date>` under Updates.
 
+## 1.10 (2026-12-01)
+
+**For people:** automations follow Artheon's automation design v5: a piece of routine work climbs from a prompt to a skill, a personal Claude schedule and a shared automation on Claude Managed Agents, and work with many items runs as a volume automation in n8n. Processes' Runs on can now say Managed Agents, Where things go says where automations and scheduled jobs are listed, and personal Automations tables have a Runs on column with the same values.
+
+**Steps for agents:**
+1. Processes (`db-processes`): add the Runs on option Managed Agents (blue) and replace the descriptions of Done by, Runs on and Definition with the text in [template texts](template-texts.md), "Descriptions". Done when a fetch shows the option and the three descriptions.
+2. Agent Instructions (`agent-instructions`): in "How this base works", replace the section "Where things go" with the text in [template texts](template-texts.md); it adds the row "An automation or scheduled job" after "How recurring work is done". Done when a fetch shows the row.
+3. Automations (`pg-factories`): replace the "Automations" paragraph with the text in [template texts](template-texts.md), "Home views and Databases pages". Done when a fetch shows Runs on and Definition in it.
+4. Automations (each person's `ps-factories` the owner names, and the personal space template): rename the table column "Where it runs" to "Runs on", set each row to Claude schedule, Managed Agents, n8n or Owner agent (a short note in brackets is fine), and add the Runs on line under "Scheduled jobs". Done when every row's Runs on starts with one of the four values.
+5. Agent Instructions - \<Name> (each the owner names, and the personal space template): replace the Automations line under "My space" with the 1.10 wording ([template texts](template-texts.md), "My space").
+6. Move the version line to `Template version 1.10, <date>` ("Applying an update", step 6).
+
 ## 1.9 (2026-11-30)
 
 **For people:** cycles get a light planning rhythm. Each issue shows how many cycles it slipped (Carried), each cycle has a one-line Goal, and a cycle page holds a Plan written at the start and a Review written at the end. A new Cycle rituals page in How we work holds the company's own inputs for planning. On the Automations pages, each scheduled job has its own page with its exact prompt, so any job can be recreated by copying it. The `project-management` plugin's `pm-cycle-planning` and `pm-daily-standup` skills use all of this; installing them is optional.

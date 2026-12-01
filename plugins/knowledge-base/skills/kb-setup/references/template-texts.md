@@ -37,6 +37,7 @@ This is <Company>'s shared knowledge, kept by its people and their agents. This 
 |---|---|
 | How the company works (a fact, rule, principle) | The wiki page that covers it; a new page under the right hub only if none does |
 | How recurring work is done | Its process in Processes: follow it, or add one with Status Proposed if none exists |
+| An automation or scheduled job | Its row in Processes, with Done by, Runs on and Definition; a person's own one on the Automations page in their Home |
 | A meeting | Meetings, linked to its Client and Project; the transcript stays in Drive, linked as Transcript |
 | A decision | Decisions, then update the page it governs |
 | An idea not being worked on | Ideas |
@@ -217,6 +218,9 @@ Property references follow renames on their own; the quoted option names do not.
 - **Issues' Carried** (number, layout: hide if empty): "How many cycles this issue slipped and was kept. Cycle planning adds 1; at 2 or more the issue is split, shrunk, dropped to Backlog or canceled."
 - **Deals' Stage** and **Issues' Status** descriptions name their options; rewrite them with the options.
 - **Clients' Contacts** (two-way, shown on People as **Client**): "The people we deal with at this client. Two-way: each person shows this client as Client; set either side." People's Client: "The client organisation this person works for. Two-way with Contacts on Clients; set either side."
+- **Processes' Done by:** "Person: a person does it. Agent: a person's agent does it for them. Automation: it runs on its own, as a Claude schedule, on Managed Agents or in n8n."
+- **Processes' Runs on** (options n8n, Claude schedule, Owner agent, Managed Agents): "For Done by Automation or Agent: where it runs. Claude schedule: a person's own scheduled task. Managed Agents: a shared automation. n8n: a volume automation or plumbing. Owner agent: the owner's agent."
+- **Processes' Definition:** "For automations: links to the skill, and to the Managed Agents agent or n8n workflow that runs it."
 - **Notes** (personal): title rule "a Daily note's title is the date the Daily template sets"; Name: "What the note is about. Daily: the date the Daily template sets. Meeting: \"YYYY-MM-DD Topic - Counterparty\"."
 
 ## Wiki properties
@@ -269,12 +273,12 @@ Without a module, its page goes; databases that every base keeps (Projects; Clie
 **Home - \<Name>** Home view:
 1. Two columns at the very top, no heading: on the left the "New capture" button (adds a Notes page with Type Capture, then opens it); on the right one plain line, "📅 Today's note: <mention of today's daily note>". A mention, not a view, so the nightly personal job can re-point it each day with one targeted edit; setup points it at the person's first daily note. In the master it reads "📅 Today's note:" with a grey placeholder, "set at setup, then each night".
 2. "Start here": a mention of Agent Instructions - \<Name>, then the `/kb-guide` line.
-3. "Areas": the area page blocks, each with one emoji. The master has one starter area, 🤖 AI, holding the person's **Automations** page (intro line, then "Scheduled jobs": the job-page line and a table Job, When, What it does, Where it runs); the 1:1 page shows here too.
+3. "Areas": the area page blocks, each with one emoji. The master has one starter area, 🤖 AI, holding the person's **Automations** page (intro line, then "Scheduled jobs": the job-page line and a table Job, When, What it does, Runs on, where Runs on uses the values of Processes: Claude schedule, Managed Agents, n8n or Owner agent); the 1:1 page shows here too.
 4. "My records": a tabs block with linked views: Captures, Active projects, Recent notes, Reading (when kept).
 
 **Databases** (personal): one intro line, then Notes, Projects, Reading, People and Tasks, whichever the person keeps, as child database blocks.
 
-**Automations** (company, under the AI hub): "The company's automations, then the company's scheduled jobs. Each person's own jobs, such as their personal nightly job, are on the Automations page under the AI area of their Home." Then "Automations": "Each automation is a row in Processes with Done by Automation; its definition lives in the automation platform. For each one: what it does, which process it serves, who looks after it, and where it runs." Then "Scheduled jobs": "Each job has its own page below with what it does, its schedule, model, skill, exact prompt, where it runs and since when; this table is the index, with each Job a mention of its page." and a table Person, Job, When, What it does.
+**Automations** (company, under the AI hub): "The company's automations, then the company's scheduled jobs. Each person's own jobs, such as their personal nightly job, are on the Automations page under the AI area of their Home." Then "Automations": "Each automation is a row in Processes with Done by Automation, Runs on (Claude schedule, Managed Agents or n8n) and Definition (links to its skill and to the Managed Agents agent or n8n workflow). For each one: what it does, which process it serves, who looks after it, and where it runs." Then "Scheduled jobs": "Each job has its own page below with what it does, its schedule, model, skill, exact prompt, where it runs and since when; this table is the index, with each Job a mention of its page." and a table Person, Job, When, What it does.
 
 **Automations** (personal, under the AI area): "My scheduled jobs and automations. Company jobs are on the company's Automations page." Then "Scheduled jobs" with the same job-page line as the company page.
 
@@ -320,7 +324,7 @@ Read after the company Agent Instructions whenever you work for <Name>. <Name> e
 - <Home - <Name> mention>: my wiki and home page; its top-level pages are my areas.
 - <Databases mention>: the page that holds my databases below.
 - <Notes mention>: captures, notes, daily notes, resources, private meetings. The nightly job creates each day's note from the Daily template and links it from Home - <Name>, so find today's note (Type Daily, Date today) rather than creating one; only the nightly job creates daily notes, and the daily stand-up when the nightly job has missed a day. Agents write in a daily note under Agent; the daily stand-up also adds the Work todos I agree to in it. When you create a note, set its Daily note to today's daily note; the daily note lists the notes linked to it. Views: By day, Captures, Daily, Resources, Meetings, Edited recently. Templates: Daily `<id>`, Meeting `<id>`; a capture needs none.
-- <Automations mention> (under the AI area of Home - <Name>): my scheduled jobs, each on its own page with its prompt, indexed in the page's table. A job of mine is listed here, never on the company's Automations page.
+- <Automations mention> (under the AI area of Home - <Name>): my scheduled jobs and automations, each on its own page with its prompt, indexed in the page's table with Runs on (Claude schedule, Managed Agents, n8n or Owner agent, as in Processes). A job of mine is listed here, never on the company's Automations page.
 - 1:1 pages (copies of <1:1 - Name mention>, under Home - <Name>): one running page per person I meet one to one, shared with them. (Managers.)
 - <Projects mention>: my personal projects. Template: Project `<id>`. (Owners; optional for others.)
 - <Reading mention>: books I read or want to read. (Optional.)
