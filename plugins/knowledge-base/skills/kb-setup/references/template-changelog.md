@@ -27,6 +27,17 @@ Each entry has:
 5. "This company" and "Company notes" are the company's: never touch them.
 6. Last, when every step is checked: move the Agent Instructions version line to the new version and date, change the Template page's "Template version" line to match, and write `<version> applied <date>` under Updates.
 
+## 1.11 (2026-12-23)
+
+**For people:** a New capture button at the top of Home - \<Company>. It adds a page to Captures, a new company database for quick notes nobody has placed yet, and the nightly company job files them.
+
+**Steps for agents:**
+1. Shared (`pg-shared`): create the database Captures (`db-captures`, 📥) with Name (title), Created by, Created time and Last edited time, and the description in [template texts](template-texts.md), "Descriptions". Views: Captures (newest first) and Edited recently (Last edited time within a week). Add it to the parts map. Done when a fetch shows both views.
+2. Home - \<Company>: list Captures first under Databases > Shared. Done when a fetch shows the mention.
+3. Home - \<Company>, in the app ([app-only steps](app-only-steps.md), "Company capture button"): build the New capture button at the very top and test it.
+4. Agent Instructions (`agent-instructions`): in "How this base works", add the "A quick company note with no clear place yet" row to "Where things go" ([template texts](template-texts.md)). In the databases table under "This company", add the Captures row; this is the one line an update adds there. Done when a fetch shows both rows.
+5. Move the version line to `Template version 1.11, <date>` ("Applying an update", step 6).
+
 ## 1.10 (2026-12-01)
 
 **For people:** automations follow Artheon's automation design v5: a piece of routine work climbs from a prompt to a skill, a personal Claude schedule and a shared automation on Claude Managed Agents, and work with many items runs as a volume automation in n8n. Processes' Runs on can now say Managed Agents, Where things go says where automations and scheduled jobs are listed, and personal Automations tables have a Runs on column with the same values.

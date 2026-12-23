@@ -80,7 +80,7 @@ Each step has an ID. At S1, write the whole list below to the Template page's "S
 - A3 Sub-items and "This branch"
 - A4 Sub-tasks, Sprints and cycle settings
 - A5 Relation tabs
-- A6 Views, filters and formulas the MCP cannot set
+- A6 Views, filters and formulas the MCP cannot set; then test the company capture button (same file)
 - A7 Lock Agent Instructions
 - A8 Groups and access
 - A9 Claude Team settings

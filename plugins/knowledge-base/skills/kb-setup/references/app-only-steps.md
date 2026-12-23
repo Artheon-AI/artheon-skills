@@ -4,7 +4,7 @@ Steps the Notion MCP cannot do. Do them yourself in the browser when you have on
 
 Notion's app shows MCP edits after a few seconds; reload before judging a page.
 
-Contents: A1 teamspaces; A2 wikis; A3 sub-items; A4 Sub-tasks and Sprints; A5 relation tabs; A6 views, filters, formulas, templates and defaults; A7 lock; A8 groups; A9 Claude Team; Private pages; personal Home and daily note; Open on start; sidebar.
+Contents: A1 teamspaces; A2 wikis; A3 sub-items; A4 Sub-tasks and Sprints; A5 relation tabs; A6 views, filters, formulas, templates and defaults; A7 lock; A8 groups; A9 Claude Team; Private pages; company capture button; personal Home and daily note; Open on start; sidebar.
 
 ## A1 Teamspaces and Move to
 
@@ -106,6 +106,10 @@ Check: ask the owner to open a new conversation and confirm the instructions app
 ## Private pages
 
 Moving a page into someone's Private section is an app step. `notion-move-pages` to the workspace keeps the teamspace's access, and the page shows under Shared. Click-list: "..." > Move to > Private pages > "Make this page private?" > Move to private. Check: the page's Share lists only its person.
+
+## Company capture button
+
+**New capture button** at the very top of Home - \<Company>: press it. It should open a new page in this company's own Captures (the breadcrumb shows Databases > Shared > Captures). If it adds to another Captures, or is missing, rebuild it there: `/button` > name "New capture" > New action > "Add page to..." > the company's Captures > New action > "Open page, form, or URL" > the page added in step 1 > Done. Buttons are app-only. Check: the test page is in Captures; trash it.
 
 ## Personal Home and daily note
 

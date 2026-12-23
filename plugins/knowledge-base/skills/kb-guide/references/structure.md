@@ -17,16 +17,17 @@ This file is the one place for structure facts; update it when the template chan
 Open to every member. Its top level holds exactly three items, in this order:
 
 1. **Home - <Company>**: the company wiki; its top-level pages are the seven hubs. Its Home view is the front door, top to bottom:
+   - the **New capture** button: adds a page to the company's Captures and opens it;
    - **Start here**: Agent Instructions and the line "New here or stuck? Type `/kb-guide` in Claude to learn the base or ask how to do something.";
    - **Knowledge hubs**: the seven hubs;
    - **Modules**: two columns linking the module pages, Project management and CRM (those the base has);
    - **Databases**: three columns, Project management, CRM and Shared, each listing its databases;
    - **At a glance**: tabs with compact live lists: Projects in progress, Current cycle (with project management), Deals today (with the CRM), Recent meetings, Recent decisions, Wiki edits.
-   It holds only headings, links, live views and the `/kb-guide` line, with no intro or description lines, and no create buttons: records start in their database.
+   It holds only headings, links, live views and the `/kb-guide` line, with no intro or description lines, and no other create buttons: records start in their database.
 2. **Databases**: a plain page, not a wiki. One intro line, then three pages that hold the databases:
    - **Project management** (module page): one line on how it works, tabs Current cycle, Issues, Projects, Milestones, then Projects, Issues, Cycle board, Cycles, Milestones (and Goals).
    - **CRM** (module page): one line ("Deals is the worklist, People the address book, Clients the organisations."), tabs Pipeline, Reach out, Clients, Partners, then Clients, Deals, People, Partners, Proof.
-   - **Shared**: Meetings, Decisions, Ideas, Processes (and Equipment, Events).
+   - **Shared**: Captures, Meetings, Decisions, Ideas, Processes (and Equipment, Events).
    A base without a module has no page for it; its everyday databases sit in Shared.
 3. **Agent Instructions**: the map of the base for agents and curious people. Locked: everyone reads it, the owner edits it.
 
@@ -66,6 +67,7 @@ Grouped as on the Databases page. Projects, Issues and Clients open on "All", a 
 
 - **Meetings**: titled "YYYY-MM-DD Topic - Counterparty"; Type Internal, Client, Partner, Sales or Retro; a Summary, with recording and transcript linked from Drive. Templates Meeting and Retro.
 - **Decisions**: titled as the decision itself. Status Proposed, Accepted, Superseded. "Governs" links the wiki page it changes.
+- **Captures**: quick company notes with no clear place yet; the nightly company job files them. Private captures go to the person's own Notes.
 - **Ideas**: ideas nobody is working on yet. Status New, Exploring, Trying, Parked, Adopted, Dropped.
 - **Processes**: recurring work, titled as a verb phrase. Status Current, Proposed, Retired; Done by a Person, an Agent or an Automation; Runs on and Definition say where an automation runs and link its definition. Views Map, By owner, Proposed.
 - Optional: **Equipment**, **Events**.
@@ -110,6 +112,7 @@ The company Agent Instructions page has the full, current table; use it first. T
 | How recurring work is done | Its process in Processes |
 | A meeting | Meetings, linked to its Client and Project |
 | A decision | Decisions, then update the page it governs |
+| A quick company note with no clear place yet | Captures |
 | An idea nobody is working on | Ideas |
 | Work being done | Projects (and Issues with project management) |
 | A project's working documents | Subpages of the project |

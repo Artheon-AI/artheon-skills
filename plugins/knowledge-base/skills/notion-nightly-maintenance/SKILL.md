@@ -21,6 +21,7 @@ Done when a daily note for today exists with the template body and the Home line
 
 ## 4. Collect the night's pages
 - Personal: every row of the Notes "Captures" view.
+- Company: every row of the company's Captures database, when the base has one.
 - The "Edited recently" view of each database and wiki in scope, keeping pages edited since yesterday.
 - Plain pages outside databases: search with `created_date_range` since yesterday and the person as creator, scoped to the scope's teamspaces or the Private section's top-level pages.
 - Leave pages edited in the last couple of hours; tomorrow's run takes them.
@@ -29,6 +30,7 @@ Done when every candidate page is fetched.
 ## 5. File each page
 Leave a page that already fits. Otherwise:
 - Captures (Personal): a capture that is clearly company material moves into the right company database with `notion-move-pages` (notes from a company meeting become a Meetings row, a new lead a Deal or People row). The move keeps the body and drops the Notes properties, so then set the new row's title by that database's rule, its properties and its links. Every other capture stays here: set Type (Note, Daily, Resource, Meeting), Area and Project, a title by the rule if it has none, and links to the company records it mentions. Daily notes stay private, their Work part included.
+- Captures (Company): move each one to where the Where things go table sends it, with `notion-move-pages` for a new row or page, then set that row's title, properties and links; when a page already covers it, add the content there and move the emptied capture to Trash. A capture with no clear place stays in Captures, and the finish line names it.
 - Daily note (Personal): on every Notes page that is not itself a daily note and has an empty Daily note, set it to the daily note of the day the page was created (Type Daily, Date that day), for today and past days alike. When that day has no daily note, leave Daily note empty.
 - Properties: fill the empty ones from the page and its context; values a person set stay.
 - Records (Company): create the Meeting, Person, Client or Partner a new page clearly describes, with its template ID, and link it.
@@ -49,7 +51,7 @@ Done when yesterday's daily note is in Trash or kept for one of those reasons.
 - Personal: work in the Private section. Company databases receive only the captures moved in step 5, and a moved page keeps no links into the Private section.
 - Company: stay in the teamspaces; Private sections are outside your scope.
 - Apart from those captures, move nothing into a more open teamspace.
-- The one deletion is step 6's untouched, unlinked daily note from yesterday, moved to Trash.
+- Only two things go to Trash: step 6's untouched, unlinked daily note from yesterday, and a company capture whose whole content now sits in another page.
 
 ## Finish
 End with one line: today's daily note (made or found), what you filed, moved, linked, trashed and left, and why anything was left. When nothing needed filing, end with "Nothing to file."

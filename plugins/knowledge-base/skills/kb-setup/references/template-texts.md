@@ -40,6 +40,7 @@ This is <Company>'s shared knowledge, kept by its people and their agents. This 
 | An automation or scheduled job | Its row in Processes, with Done by, Runs on and Definition; a person's own one on the Automations page in their Home |
 | A meeting | Meetings, linked to its Client and Project; the transcript stays in Drive, linked as Transcript |
 | A decision | Decisions, then update the page it governs |
+| A quick company note with no clear place yet | Captures; the nightly company job files it |
 | An idea not being worked on | Ideas |
 | Work being done | Projects; with project management, each piece of work is an Issue in its Project |
 | A project's working documents (research, logs, drafts) | Sub-pages of the project |
@@ -159,6 +160,7 @@ Rows of the databases table in the master, with their "What goes here" and main 
 | Processes | Recurring work, titled as a verb phrase | Map, By owner, Proposed, Edited recently | Process |
 | Partners | Suppliers, subcontractors, vendors, referral partners | Active, Edited recently | Partner |
 | Decisions | Decisions, titled as the decision itself | Recent, Proposed, Edited recently | Decision |
+| Captures | Quick company notes waiting to be filed | Captures, Edited recently | None |
 | Ideas | Ideas not being worked on | New, To raise again, Edited recently | None |
 | Issues | Work to do, one issue per piece, in its Project | All, Triage, Mine, Current cycle (Cycle board), Edited recently | Issue |
 | Cycles | Notion's sprints, used as cycles; Notion creates and closes them | Current cycle (Cycle board), All cycles | None |
@@ -216,6 +218,7 @@ Property references follow renames on their own; the quoted option names do not.
 - **Cycles:** "Notion's sprints, used as cycles: Notion creates, starts and closes them, and moves unfinished issues to the next one. Notion titles them "Sprint N". Never create cycles or change their dates or names; find the current one through the Current cycle view on the Cycle board. The Goal and the page's Plan and Review sections are the cycle log, written at cycle planning."
 - **Cycles' Goal** (text): "The cycle's outcome in one line, in words, never a numeric target. Set at cycle planning."
 - **Issues' Carried** (number, layout: hide if empty): "How many cycles this issue slipped and was kept. Cycle planning adds 1; at 2 or more the issue is split, shrunk, dropped to Backlog or canceled."
+- **Captures:** "Quick company notes, written down before anyone decides where they belong. The nightly company job moves each one to its place. Title: optional."
 - **Deals' Stage** and **Issues' Status** descriptions name their options; rewrite them with the options.
 - **Clients' Contacts** (two-way, shown on People as **Client**): "The people we deal with at this client. Two-way: each person shows this client as Client; set either side." People's Client: "The client organisation this person works for. Two-way with Contacts on Clients; set either side."
 - **Processes' Done by:** "Person: a person does it. Agent: a person's agent does it for them. Automation: it runs on its own, as a Claude schedule, on Managed Agents or in n8n."
@@ -237,19 +240,19 @@ The wikis' Home views, the Databases pages, the module pages and the hubs' Recor
 
 **Grouped lists.** Projects, Issues and Clients open on their "All" view: a list grouped by Status (Clients: by Stage) in Linear order, empty groups hidden, Done (Clients: Former) collapsed, Canceled hidden. The orders: Issues In progress, Todo, Backlog, Triage, Done; Projects In progress, Planned, Paused, Backlog, Done; Clients Client, Prospect, Former. The module tabs that group by status use the same order. Group order and collapsed groups are set in the app ([app-only steps](app-only-steps.md), A6).
 
-**Home - \<Company>** Home view:
+**Home - \<Company>** Home view, with the "New capture" button at the very top, no heading (adds a page to the company's Captures, then opens it):
 1. "Start here": a mention of Agent Instructions, then the line "New here or stuck? Type `/kb-guide` in Claude to learn the base or ask how to do something."
 2. "Knowledge hubs": the seven hubs' page blocks.
 3. "Modules": two columns, each a mention of one module page: Project management, CRM (only the modules this base has).
 4. "Databases": three columns, Project management, CRM and Shared, each a list of mentions of its databases (as on the Databases page).
 5. "At a glance": a tabs block with linked views: Projects in progress (Status In progress), Current cycle (a linked Issues list filtered to Cycle: Current, grouped by Status; project management), Deals today (CRM), Recent meetings, Recent decisions, Wiki edits (the company wiki, edited in the last week).
 
-No create buttons.
+No other create buttons.
 
 **Databases** (company): one intro line ("Every company database, in its module. Agents reach them by the IDs in Agent Instructions."), then three child pages, each holding its databases as child database blocks:
 - 📌 **Project management**: Projects, Issues, Cycle board, Cycles, Milestones, Goals.
 - 📇 **CRM**: Clients, Deals, People, Partners, Proof.
-- 📚 **Shared**: Meetings, Decisions, Ideas, Processes, Equipment, Events. A plain page, no text.
+- 📚 **Shared**: Captures, Meetings, Decisions, Ideas, Processes, Equipment, Events. A plain page, no text.
 
 **Module pages.** Each is one line, one tabs block, then its database blocks:
 - Project management: "Projects hold the work and Issues the pieces of it; each week's Issues run in a cycle on the Cycle board, which Notion starts and closes." Tabs: Current cycle (Issues, Cycle: Current, grouped by Status; shows Carried), Issues (grouped by Status), Projects (grouped by Status), Milestones (by Target date).
