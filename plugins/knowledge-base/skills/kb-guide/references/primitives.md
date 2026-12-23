@@ -94,7 +94,7 @@ Doc: https://www.notion.com/help/database-templates
 
 ## Buttons
 
-A block that runs a small action when clicked, such as creating a page with set properties. The personal Home has a **New capture** button that adds a capture to the person's Notes and opens it. Buttons are made in the Notion app; agents cannot create them over the Notion tools.
+A block that runs a small action when clicked, such as creating a page with set properties. The personal Home has a **New capture** button that adds a capture to the person's Notes and opens it; Home - <Company> has one that adds to the company's Captures. Buttons are made in the Notion app; agents cannot create them over the Notion tools.
 
 Doc: https://www.notion.com/help/buttons
 

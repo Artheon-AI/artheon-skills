@@ -14,7 +14,7 @@ Call `notion-get-self`. If the Notion tools are missing or refused, stop and end
 Fetch the company Agent Instructions and the owner's Agent Instructions - <Name>. Their page IDs are in your instructions; when they are not, search by title: "Agent Instructions" at the top of the company teamspace, "Agent Instructions - <Name>" in the owner's Private section. Read the Decisions titled "Structure: ..." and the owner's "Structure changes" lines: these are the structure as decided. Keep it; never reverse a recent change or redo one the owner undid.
 
 ## 3. Read the week
-Go through the "Edited recently" view of every database and wiki, and the Notes "Captures" view. Note what moved in the company and in the owner's space. Captures several days old mean the nightly jobs have stopped.
+Go through the "Edited recently" view of every database and wiki, the Notes "Captures" view and the company's Captures database, when the base has one. Note what moved in the company and in the owner's space. Captures several days old mean the nightly jobs have stopped.
 
 ## 4. Finish what the nightly jobs left
 For pages still unfiled, use step 5 of `notion-nightly-maintenance`, keeping its boundaries: only captures that are clearly company material move to the company base.

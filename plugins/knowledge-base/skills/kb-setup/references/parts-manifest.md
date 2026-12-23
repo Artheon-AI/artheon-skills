@@ -130,6 +130,7 @@ Hubs are the top-level pages of `wiki-home`; wiki pages are children of their hu
 | `db-proof` | ⭐ Proof | `pg-crm` | Service firms | Kept for service firms; optional otherwise | - |
 | `db-meetings` | 📅 Meetings | `pg-shared` | All | Always | - |
 | `db-decisions` | ⚖️ Decisions | `pg-shared` | All | Always | - |
+| `db-captures` | 📥 Captures | `pg-shared` | All | Always | - |
 | `db-ideas` | 💡 Ideas | `pg-shared` | All | Always | - |
 | `db-processes` | 🔁 Processes | `pg-shared` | All | Always | - |
 | `db-equipment` | 💻 Equipment | `pg-shared` | - | Optional | - |
